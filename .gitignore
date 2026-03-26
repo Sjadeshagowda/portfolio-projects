@@ -1,0 +1,30 @@
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Pycache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyTorch/Deep Learning Models
+*.pth
+*.pt
+*.onnx
+*.weights
+
+# Datasets
+dataset/
+dataset_extracted/
+*.zip
+*.tar.gz
+
+# IDE/OS
+.vscode/
+.idea/
+.DS_Store
